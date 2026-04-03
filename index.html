@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- SEO META -->
+<meta name="keywords" content="website design, small business website, fast website development, SEO website, booking websites, Nexusweb">
+<meta name="author" content="Nexusweb">
+<meta property="og:title" content="Nexusweb | High-Converting Websites">
+<meta property="og:description" content="Websites built in 24-72 hours with 6-month maintenance policy.">
+<meta property="og:type" content="website">
+
+<!-- SCHEMA MARKUP -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Nexusweb",
+  "url": "https://nexusweb.us",
+  "description": "We build high-converting websites for businesses with a 6-month maintenance guarantee.",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+1-248-408-2328",
+    "contactType": "customer service"
+  }
+}
+</script>
+
+<!-- CSS -->
+<style>
+body {margin:0;font-family:'Segoe UI', Roboto, sans-serif;background: linear-gradient(135deg, #0d0d0d 0%, #1a1a1a 100%);color:#fff;scroll-behavior:smooth;}
+a {text-decoration:none;color:inherit;}
+h1,h2,h3,h4,h5 {margin:0;font-weight:700;}
+p {margin:0 0 8px;}
+button, select {cursor:pointer;transition:all 0.3s ease;}
+img {max-width:100%;border-radius:10px;}
+
+/* HEADER */
+header {display:flex;justify-content:space-between;align-items:center;padding:10px 20px;background:rgba(0,0,0,0.8);backdrop-filter:blur(6px);position: relative;}
+header .logo {font-size:22px;color:gold;font-weight:900;}
+
+/* STICKY PAY & BOOK BUTTON */
+.sticky-btn {position:fixed;top:20px;right:20px;background:gold;color:#000;padding:12px 18px;border-radius:8px;font-weight:700;font-size:14px;z-index:999;box-shadow:0 5px 15px rgba(0,0,0,0.5);transition:all 0.3s;}
+.sticky-btn:hover {transform:scale(1.05);}
+
+/* HERO */
+.hero {background: url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;text-align:center;padding:140px 15px 80px;position:relative;color:#fff;}
+.hero::before {content:"";position:absolute;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,0.6);}
+.hero h1, .hero p, .hero .cta-btn {position:relative; z-index:1;}
+.hero h1 {font-size:44px;margin-bottom:16px;line-height:1.2;}
+.hero p {font-size:20px;max-width:650px;margin:0 auto 25px;}
+.hero .cta-btn {display:inline-block;padding:16px 28px;background:gold;color:#000;font-weight:700;font-size:16px;border-radius:10px;transition:all 0.3s;}
+.hero .cta-btn:hover {transform:scale(1.05);opacity:0.9;}
+
+/* SECTIONS */
+.section h2 { text-align:center;font-size:28px;margin-bottom:12px;color:gold; }
+.gold-line { width:60px; height:3px; background:gold; margin:6px auto 15px; border-radius:2px; }
+
+/* SPECIAL OFFERS HOVER */
+.special-offer {position: relative; cursor: pointer;}
+.special-offer .offer-popup {display: none; position: absolute; top:110%; left:0; width:100%; background: rgba(0,0,0,0.95); border:2px solid gold; border-radius:12px; padding:18px; box-shadow:0 10px 25px rgba(255,215,0,0.5); color:#fff; z-index:10; transition: all 0.3s ease;}
+.special-offer:hover .offer-popup {display:block;}
+.special-offer .offer-popup p {margin:8px 0;font-size:14px;line-height:1.4;}
+
+/* PANELS */
+.panel-container {display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap:15px; max-width:1000px; margin:0 auto 25px;}
+.panel.luxury-card {background: rgba(0,0,0,0.6); border:2px solid gold; border-radius:12px; padding:18px; box-shadow:0 5px 15px rgba(0,0,0,0.5); transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;}
+.panel.luxury-card:hover {transform: translateY(-6px); box-shadow: 0 15px 30px rgba(255,215,0,0.5); background: rgba(0,0,0,0.7);}
+.panel.luxury-card h3 {color:gold; font-size:1.2rem; margin-bottom:8px;}
+.panel.luxury-card p {color: #fff; font-size:0.9rem; line-height:1.4rem;}
+
+.service-btn {display:inline-block;padding:12px 20px;border-radius:8px;font-weight:700;font-size:14px;text-decoration:none;margin-top:10px;transition: all 0.3s;}
+.service-btn.yellow {background-color:#FFD700;color:#000;}
+.service-btn.yellow:hover {opacity:0.85;}
+.faq {max-width:800px;margin:30px auto;}
+.faq-item {background: rgba(0,0,0,0.6); padding:16px; margin-bottom:12px; border-radius:10px; box-shadow:0 4px 15px rgba(0,0,0,0.3);}
+.faq-item h3 {font-size:16px;margin-bottom:6px;color:gold;}
+.faq-item p {color:#fff;}
+.map-container {max-width:900px;margin:0 auto;overflow:hidden;border-radius:12px;}
+.map-container iframe {width:100%;height:350px;border:0;border-radius:12px;box-shadow:0 6px 20px rgba(0,0,0,0.5);}
+.contact {background: rgba(0,0,0,0.7);padding:22px;border-radius:12px;max-width:520px;margin:20px auto;box-shadow:0 6px 18px rgba(0,0,0,0.5);transition: all 0.5s ease;}
+.contact.highlight { box-shadow: 0 0 35px 6px gold; transform: scale(1.02); }
+.contact h2 {text-align:center;color:gold;margin-bottom:10px;}
+.contact input, .contact select, .contact textarea {width:100%;padding:12px;margin:6px 0;border-radius:6px;border:1px solid #ccc;font-size:14px;}
+.contact button { background:gold;color:#000;padding:14px;font-weight:700;border:none;border-radius:10px;width:100%;font-size:16px;transition:all 0.3s; }
+.contact button:hover { background:#f5c242; }
+.about, .terms {max-width:750px;margin:20px auto;padding:18px;text-align:center;background: rgba(0,0,0,0.6);border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,0.5);}
+.about h2, .terms h2 {color:gold;margin-bottom:10px;}
+.about p, .terms p {color:#fff; line-height:1.5;}
+.why-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:15px;max-width:1000px;margin:0 auto 25px;}
+.why-box {background: rgba(0,0,0,0.6);padding:16px;border-radius:10px;text-align:center;box-shadow:0 5px 15px rgba(0,0,0,0.3);}
+.why-box h3{color:gold;margin-bottom:6px; font-size:15px;}
+.why-box p{font-size:13px; line-height:1.4;}
+.exit-popup {display:flex;position:fixed;bottom:-100%;left:0;right:0;width:100%;height:100%;background: rgba(0,0,0,0.85);z-index:9999;justify-content:center;align-items:center;transition: bottom 0.5s ease;}
+.exit-popup-content {background: rgba(0,0,0,0.95);border:2px solid gold;border-radius:12px;padding:25px 30px;max-width:400px;text-align:center;color:#fff;box-shadow:0 10px 25px rgba(255,215,0,0.5);}
+.exit-popup-content h2 {color:gold;font-size:20px;margin-bottom:10px;}
+.exit-popup-content p {font-size:14px;margin-bottom:10px;}
+#exit-contact {width: 100%;padding: 12px;margin-bottom: 10px;border-radius: 6px;border: 1px solid #ccc;font-size: 14px;}
+.claim-btn, .close-btn {display: inline-block;padding: 12px 18px;margin: 5px 5px 0 5px;border: none;border-radius: 8px;font-weight: 700;font-size: 14px;cursor: pointer;transition: all 0.3s ease;}
+.claim-btn {background: gold;color: #000;}
+.claim-btn:hover {opacity: 0.85;transform: scale(1.05);}
+.close-btn {background: #444;color: #fff;}
+.close-btn:hover {opacity: 0.85;transform: scale(1.05);}
+footer {text-align:center;padding:25px;color:#777;background:rgba(0,0,0,0.8);margin-top:20px;border-top:2px solid gold;}
+@media(max-width:768px){.panel-container{grid-template-columns:1fr;}.hero h1{font-size:32px;}.hero p{font-size:16px;}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Nexusweb</div>
+</header>
+<a href="#contact" class="sticky-btn">💳 Pay & Book</a>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <h1>High-Converting Websites Delivered Fast</h1>
+    <p>Get more bookings for your business with professional websites built in 24-72 hours.</p>
+    <a href="#contact" class="cta-btn">💳 Get Started Now</a>
+  </section>
+
+  <!-- TRUSTED -->
+  <section class="section">
+    <h2>Trusted by 50+ Businesses</h2>
+    <p style="color:#fff; font-size:16px; max-width:600px; margin:5px auto;">Hundreds of businesses rely on Nexusweb for fast, high-converting websites. Join our growing list of satisfied clients!</p>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section">
+    <h2>Our Services</h2>
+    <div class="gold-line"></div>
+    <div class="panel-container">
+      <div class="panel luxury-card"><h3>Starter ($400)</h3><p>1 page site (basic info + booking link)</p><a href="#contact" class="service-btn yellow">💳 Pay & Book</a></div>
+      <div class="panel luxury-card"><h3>Growth ($800)</h3><p>Multi-page site + booking + basic SEO. 24/7 online support, personal contact, money-back guarantee.</p><a href="#contact" class="service-btn yellow">💳 Pay & Book</a></div>
+      <div class="panel luxury-card"><h3>Premium ($1500)</h3><p>Full website + branding + optimization. Includes personal phone, 24/7 support, 6-month bug fix policy.</p><a href="#contact" class="service-btn yellow">💳 Pay & Book</a></div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section class="section">
+    <h2>Our Work</h2>
+    <div class="gold-line"></div>
+    <div class="panel-container">
+      <div class="panel luxury-card"><h3>HVAC Business Website</h3><p>Professional HVAC website designed to increase bookings and local visibility.</p><a href="https://absolutecomforts.com/" target="_blank" class="service-btn yellow">View Website</a></div>
+      <div class="panel luxury-card"><h3>LuxeHairStudio Template</h3><p>Modern website template for beauty salons and hair studios. Optimized for mobile and SEO.</p><a href="#" class="service-btn yellow">View Template</a></div>
+    </div>
+  </section>
+
+<!-- SPECIAL OFFERS -->
+<section class="section">
+  <h2>Special Offers</h2>
+  <div class="gold-line"></div>
+
+  <div class="panel-container">
+
+    <div class="panel luxury-card special-offer-trigger">
+      <h3>🚀 Launch Discount - 15% Off</h3>
+      <p>Get your custom website built this month and save 15% on any package. Hurry, offer valid until the end of this month!</p>
+    </div>
+
+    <div class="panel luxury-card special-offer-trigger">
+      <h3>🔍 Free SEO Audit</h3>
+      <p>Claim a free SEO audit if you sign up before May 1st. Optimize your site and boost traffic.</p>
+    </div>
+
+    <div class="panel luxury-card special-offer-trigger">
+      <h3>🎁 Buy 1 Premium, Get 1 Free</h3>
+      <p>Purchase a Premium package and get an additional website free. Perfect for scaling your business.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section">
+  <h2>FAQs</h2>
+  <div class="gold-line"></div>
+
+  <div class="faq-item">
+    <h3>What happens after I purchase?</h3>
+    <p>After you pay & book, you’ll get a personal contact and we begin building your website immediately.</p>
+  </div>
+
+  <div class="faq-item">
+    <h3>Delivery Time?</h3>
+    <p>24h for Starter, 48h for Growth, 72h for Premium packages.</p>
+  </div>
+
+  <div class="faq-item">
+    <h3>Can I request changes?</h3>
+    <p>6-month policy for bug fixes, feedback, and site changes.</p>
+  </div>
+
+  <div class="faq-item">
+    <h3>Money-back Guarantee?</h3>
+    <p>If your website gets flagged, you get a full refund. No questions asked.</p>
+  </div>
+</section>
+
+<!-- MAP -->
+<section class="section">
+<h2>Interactive Map</h2>
+<div class="gold-line"></div>
+<div class="map-container">
+  <iframe src="https://maps.google.com/maps?q=Michigan,USA&output=embed"></iframe>
+</div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section">
+<h2>Testimonials</h2>
+<div class="gold-line"></div>
+<div class="panel-container">
+  <div class="panel luxury-card"><h3>Client 1</h3><p>"Nexusweb built my website in 2 days and I started getting more calls immediately."</p>⭐⭐⭐⭐⭐</div>
+  <div class="panel luxury-card"><h3>Client 2</h3><p>"Super easy process. No meetings needed and everything was handled for me."</p>⭐⭐⭐⭐⭐</div>
+  <div class="panel luxury-card"><h3>Client 3</h3><p>"The 6-month support policy is huge. They actually update the site based on feedback."</p>⭐⭐⭐⭐⭐</div>
+</div>
+</section>
+
+<!-- PAY & BOOK FORM -->
+<section class="section" id="contact">
+<h2>Pay & Book</h2>
+<div class="contact">
+  <form id="booking-form" action="https://formspree.io/f/xvzvwzbe" method="POST">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Email" required>
+    <input type="tel" name="phone" placeholder="Phone Number" required>
+    <textarea name="details" placeholder="Business / Notes"></textarea>
+    <select name="package" required>
+      <option value="" disabled selected>Select Package</option>
+      <option>Starter ($400)</option>
+      <option>Growth ($800)</option>
+      <option>Premium ($1500)</option>
+    </select>
+    <select name="payment" required id="payment-method">
+      <option value="" disabled selected>Select Payment Method</option>
+      <option value="cashapp">Cash App</option>
+      <option value="venmo">Venmo</option>
+      <option value="paypal">PayPal</option>
+    </select>
+    <input type="text" name="_gotcha" style="display:none">
+    <button type="submit">Pay & Book</button>
+    <p id="success-msg" style="display:none;color:gold;margin-top:8px;">✅ Thank you! Your booking has been sent.</p>
+      </form>
+    </div>
+  </section>
+
+<!-- EXIT POPUP -->
+<div id="exit-popup" class="exit-popup">
+  <div class="exit-popup-content">
+    <h2>Wait! Special Offer 🎁</h2>
+    <p>Enter your email or phone to claim your 15% discount!</p>
+    <p>⏳ Offer expires in: <span id="exit-timer">24:00:00</span></p>
+    <input type="text" id="exit-contact" placeholder="Email or Phone">
+    <select id="exit-payment-method">
+      <option value="" disabled selected>Select Payment Method</option>
+      <option value="cashapp">Cash App</option>
+      <option value="venmo">Venmo</option>
+      <option value="paypal">PayPal</option>
+    </select>
+    <button class="claim-btn" onclick="submitExitContact()">Claim Discount</button>
+    <button class="close-btn" onclick="closeExitPopup()">Close</button>
+  </div>
+</div>
+
+<!-- WHY NEXUSWEB -->
+<section class="section">
+  <h2>Why Choose Nexusweb</h2>
+  <div class="gold-line"></div>
+  <div class="why-grid">
+  <div class="why-box">
+  <h3>Proven Results</h3>
+  <p>Websites that increase bookings, engagement, and conversions.</p>
+</div>
+    <div class="why-box"><h3>Hassle-Free</h3><p>24/7 text support. Personal contact for each client.</p></div>
+    <div class="why-box"><h3>Fast Delivery</h3><p>Websites delivered within 24-72 hours depending on package.</p></div>
+    <div class="why-box"><h3>Money-Back Guarantee</h3><p>If your website gets flagged, you get a full refund.</p></div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="section">
+  <h2>How It Works</h2>
+  <div class="gold-line"></div>
+  <div class="panel-container">
+    <div class="panel luxury-card"><h3>Step 1</h3><p>Choose your package and pay securely.</p></div>
+    <div class="panel luxury-card"><h3>Step 2</h3><p>Get a personal contact and site plan.</p></div>
+    <div class="panel luxury-card"><h3>Step 3</h3><p>We build your site fast and optimize it for bookings.</p></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section about">
+  <h2>About Our Company</h2>
+  <p>Nexusweb builds websites that bring more bookings to your business without the hassle. We are professional, fast, and reliable. Our team handles design, SEO, and optimization so you can focus on your business. Clients receive 24/7 text support, a personal contact number, and a money-back guarantee if any issues arise. We also offer a 6-month policy for bug fixes, client feedback, and website changes after purchase.</p>
+</section>
+
+<!-- TERMS -->
+<section class="section terms">
+  <h2>Terms & Agreement</h2>
+  <p>Your purchase is final after payment. Nexusweb reserves the right to terminate services at any time. The client has a 6-month policy for bug fixes and website changes. Nexusweb guarantees website delivery within 24-72 hours depending on the package. If website gets flagged, you get your money back guarantee — no problems.</p>
+</section>
+
+<footer>
+  &copy; 2026 Nexusweb. All rights reserved.
+</footer>
+
+<script>
+// GA4 page view
+window.addEventListener('load', () => {
+  if (typeof gtag === 'function') {
+    gtag('event', 'page_view', {
+      'page_title': document.title,
+      'page_location': window.location.href,
+      'page_path': window.location.pathname
+    });
+  }
+});
+
+function trackGA4Event(eventName, category, label, value = 1) {
+  if (typeof gtag === 'function') {
+    gtag('event', eventName, {
+      'event_category': category,
+      'event_label': label,
+      'value': value
+    });
+  }
+}
+
+// Button and link tracking
+document.addEventListener('click', function (e) {
+  const target = e.target.closest('a, button');
+  if (!target) return;
+
+  if (target.closest('.cta-btn, .sticky-btn, .service-btn')) {
+    trackGA4Event('button_click', 'Pay & Book', target.textContent.trim());
+  }
+  if (target.target === "_blank") {
+    trackGA4Event('outbound_click', 'Outbound Link', target.href);
+  }
+  if (target.getAttribute('href')?.startsWith("#")) {
+    trackGA4Event('internal_click', 'Internal Link', target.getAttribute('href'));
+  }
+});
+
+// Booking form
+const bookingForm = document.getElementById("booking-form");
+if (bookingForm) {
+  bookingForm.addEventListener('submit', function (e) {
+    e.preventDefault();
+    const paymentMethod = document.getElementById("payment-method").value || 'none';
+    trackGA4Event('form_submit', 'Booking Form', paymentMethod);
+
+    const successMsg = document.getElementById("success-msg");
+    successMsg.style.display = "block";
+
+    setTimeout(() => {
+      bookingForm.reset();
+      successMsg.style.display = "none";
+    }, 5000);
+
+    // Payment redirect
+    const urls = {
+      cashapp: "https://cash.app/$392shop",
+      venmo: "https://venmo.com/u/NexusWeb2026",
+      paypal: "https://www.paypal.me/Nexusweb2026"
+    };
+    if (urls[paymentMethod]) window.open(urls[paymentMethod], "_blank");
+  });
+}
+
+// Smooth scroll highlight
+document.querySelectorAll('a[href="#contact"]').forEach(link => {
+  link.addEventListener('click', function (e) {
+    e.preventDefault();
+    const contactForm = document.querySelector('#contact');
+    contactForm.scrollIntoView({ behavior: 'smooth' });
+    contactForm.classList.add('highlight');
+    setTimeout(() => contactForm.classList.remove('highlight'), 1500);
+  });
+});
+
+// =========================
+// EXIT POPUP LOGIC
+// =========================
+let exitShown = false;
+let timerInterval;
+
+document.addEventListener('DOMContentLoaded', () => {
+  const exitPopupTriggerCard = Array.from(document.querySelectorAll('.panel.luxury-card h3'))
+    .find(h3 => h3.textContent.includes("15% Off"));
+
+  if (exitPopupTriggerCard) {
+    exitPopupTriggerCard.closest('.panel.luxury-card')
+      .addEventListener('mouseenter', () => {
+        if (!exitShown) { exitShown = true; showExitPopup(); }
+      });
+  }
+
+  window.addEventListener('scroll', () => {
+    if (exitShown) return;
+    if ((window.scrollY + window.innerHeight) > (document.documentElement.scrollHeight / 2)) {
+      exitShown = true; showExitPopup();
+    }
+  });
+});
+
+function showExitPopup() {
+  const popup = document.getElementById('exit-popup');
+  popup.style.display = 'flex';
+  setTimeout(() => { popup.style.bottom = '0'; }, 50);
+
+  let endTime = localStorage.getItem('exitPopupEndTime');
+  if (!endTime) {
+    endTime = Date.now() + 24 * 60 * 60 * 1000;
+    localStorage.setItem('exitPopupEndTime', endTime);
+  }
+  startExitTimer(endTime);
+}
+
+function startExitTimer(endTime) {
+  const timerEl = document.getElementById('exit-timer');
+  function updateTimer() {
+    let time = Math.floor((endTime - Date.now()) / 1000);
+    if (time <= 0) {
+      clearInterval(timerInterval);
+      timerEl.textContent = "00:00:00";
+      localStorage.removeItem('exitPopupEndTime');
+      return;
+    }
+    const h = Math.floor(time / 3600),
+      m = Math.floor((time % 3600) / 60),
+      s = time % 60;
+    timerEl.textContent = `${h.toString().padStart(2, '0')}:${m.toString().padStart(2, '0')}:${s.toString().padStart(2, '0')}`;
+  }
+  updateTimer();
+  timerInterval = setInterval(updateTimer, 1000);
+}
+
+function submitExitContact() {
+  const contactInput = document.getElementById('exit-contact');
+  const contact = contactInput.value.trim();
+  if (!contact) return alert('Please enter email or phone.');
+
+  if (typeof gtag === 'function') {
+    gtag('event', 'exit_lead', { 'event_category': 'Exit Popup', 'event_label': contact });
+  }
+
+  // Remove old hidden input if exists
+  const existingInput = bookingForm.querySelector('input[name="exitLead"]');
+  if (existingInput) existingInput.remove();
+
+  const tempInput = document.createElement('input');
+  tempInput.type = 'hidden';
+  tempInput.name = 'exitLead';
+  tempInput.value = contact;
+  bookingForm.appendChild(tempInput);
+
+  alert('✅ Thanks! Your discount is on the way.');
+  closeExitPopup();
+}
+
+function closeExitPopup() {
+  const popup = document.getElementById('exit-popup');
+  popup.style.bottom = '-100%';
+  setTimeout(() => { popup.style.display = 'none'; }, 500);
+  clearInterval(timerInterval);
+} // =========================
+// SPECIAL OFFER TRIGGERS
+// =========================
+document.querySelectorAll('.special-offer-trigger').forEach(card => {
+  card.addEventListener('mouseenter', () => {
+    if (!exitShown) {
+      exitShown = true;
+      showExitPopup();
+    }
+  });
+
+  card.addEventListener('click', () => {
+    if (!exitShown) {
+      exitShown = true;
+      showExitPopup();
+    }
+  });
+});
+</script>
+
+</body>
+</html>
+    
+  </body>
+  
+</html>
